@@ -1,5 +1,5 @@
-#ifndef QUEUE_H
-#define QUEUE_H
+#ifndef QUEUE_2_H
+#define QUEUE_2_H
 
 typedef struct QueueNode {
 	int queue[100];
