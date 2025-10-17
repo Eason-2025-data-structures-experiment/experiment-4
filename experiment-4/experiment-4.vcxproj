@@ -128,9 +128,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="a.c" />
+    <ClCompile Include="b.c" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="QUEUE_H.h" />
+    <ClInclude Include="QUEUE_2_H.h" />
+    <ClInclude Include="QUEUE_1_H.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

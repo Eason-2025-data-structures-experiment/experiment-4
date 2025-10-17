@@ -15,12 +15,18 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="b.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
     <ClCompile Include="a.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="QUEUE_H.h">
+    <ClInclude Include="QUEUE_2_H.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="QUEUE_1_H.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>

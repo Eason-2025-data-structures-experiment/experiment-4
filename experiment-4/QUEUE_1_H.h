@@ -1,9 +1,8 @@
-#ifndef QUEUE_H
-#define QUEUE_H
+#ifndef QUEUE_1_H
+#define QUEUE_1_H
 
 typedef struct QueueNode {
 	int queue[5];
-	int rear;
 	int front;
 	int count;
 } QueueNode;
