@@ -18,9 +18,6 @@
     <ClCompile Include="b.c">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="a.c">
-      <Filter>源文件</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="QUEUE_2_H.h">
